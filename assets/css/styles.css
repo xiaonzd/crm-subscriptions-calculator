@@ -1,0 +1,14 @@
+#button-disable {
+    display: none;
+}
+
+#crm_custom_mensal .elementor-field-group-crm_custom_radio_mensal,
+#crm_custom_mensal_mobile .elementor-field-group-crm_custom_radio_mensal_mobile,
+#crm_custom_anual .elementor-field-group-crm_custom_radio_anual,
+#crm_custom_anual_mobile .elementor-field-group-crm_custom_radio_anual_mobile {
+    padding-left: 20px;
+}
+
+.planos-card .elementor-widget-button {
+    margin-top: auto;
+}
